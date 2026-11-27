@@ -1,0 +1,6 @@
+{
+  "name": "CryoGait — Frictionless AI Walking Lab",
+  "description": "Watch neuroevolutionary bipedal ragdolls attempt to walk on near-zero friction ice, evolving from violent early flailing into bizarre sliding and dolphin-diving exploits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
